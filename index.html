@@ -13,34 +13,40 @@
     <div class="container" id="container">
         <div class="form-container sign-up-container">
             <form action="#">
-                <h1>Crear Cuenta</h1>
+                <h1>Create Account</h1>
                 <div class="social-container">
                     <a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
                     <a href="#" class="social"><i class="fab fa-google-plus-g"></i></a>
                     <a href="#" class="social"><i class="fab fa-linkedin-in"></i></a>
                 </div>
-                <span>o usa tu correo para registrarte</span>
-                <input type="text" placeholder="Nombre" />
-                <input type="email" placeholder="Correo" />
-                <input type="password" placeholder="Contraseña" />
-                <button>Registrarse</button>
-                <p class="mobile-only">¿Ya tienes una cuenta? <a href="#" id="signInMobile">Iniciar Sesión</a></p>
+                <span>or use your email for registration</span>
+                <input type="text" placeholder="Name" required />
+                <input type="email" placeholder="Email" required />
+                <div class="password-container">
+                    <input type="password" placeholder="Password" required minlength="8" />
+                    <i class="fas fa-eye toggle-password"></i>
+                </div>
+                <button>Sign Up</button>
+                <p class="mobile-only">Already have an account? <a href="#" id="signInMobile">Sign In</a></p>
             </form>
         </div>
         <div class="form-container sign-in-container">
             <form action="#">
-                <h1>Inicio de Sesión</h1>
+                <h1>Sign in</h1>
                 <div class="social-container">
                     <a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
                     <a href="#" class="social"><i class="fab fa-google-plus-g"></i></a>
                     <a href="#" class="social"><i class="fab fa-linkedin-in"></i></a>
                 </div>
-                <span>o usa tu cuenta</span>
-                <input type="email" placeholder="Email" />
-                <input type="password" placeholder="Password" />
-                <a href="#">¿Olvidaste tu contraseña?</a>
-                <button>Iniciar Sesión</button>
-                <p class="mobile-only">¿No tienes una cuenta? <a href="#" id="signUpMobile">Registrarse</a></p>
+                <span>or use your account</span>
+                <input type="email" placeholder="Email" required />
+                <div class="password-container">
+                    <input type="password" placeholder="Password" required />
+                    <i class="fas fa-eye toggle-password"></i>
+                </div>
+                <a href="#">Forgot your password?</a>
+                <button>Sign In</button>
+                <p class="mobile-only">Don't have an account? <a href="#" id="signUpMobile">Sign Up</a></p>
             </form>
         </div>
         <div class="overlay-container">
